@@ -12,14 +12,13 @@ def load_model():
     'Employment_Years':[5,2,8,3,10,1,6,2,12,4,9,2,11,5,1,7],
     'Loan_Status': ['Approved', 'Rejected', 'Approved', 'Rejected', 'Approved', 'Rejected', 'Approved', 'Rejected',
                     'Approved', 'Rejected', 'Approved', 'Rejected', 'Approved', 'Approved', 'Rejected', 'Approved']
-}
-    df = pd.DataFrame(data)
-    X = df[['Applicant_Income', 'Credit_Score', 'Loan_Amount', 'Employment_Years']]
-    y = df['Loan_Status']
-    
-    model = RandomForestClassifier(n_estimators=100, random_state=42)
-    model.fit(X, y)
-    return model
+   }
+   df = pd.DataFrame(data)
+   X = df[['Applicant_Income', 'Credit_Score', 'Loan_Amount', 'Employment_Years']]
+   y = df['Loan_Status']
+   model = RandomForestClassifier(n_estimators=100, random_state=42)
+   model.fit(X, y)
+   return model
 
 model = load_model()
 
